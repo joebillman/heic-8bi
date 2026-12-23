@@ -1,0 +1,15 @@
+/.local/
+/build/
+/.zig-cache/
+/zig-out/
+*.heic
+*.heif
+*.8bi
+*.pdb
+*.obj
+*.lib
+*.exe
+*.dll
+*.zip
+*.psd
+Thumbs.db
