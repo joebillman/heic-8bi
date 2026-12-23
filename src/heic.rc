@@ -1,0 +1,39 @@
+// Windows PiPL. Four-character codes are stored least significant byte first.
+// Header, followed by vendor, property key, index, padded size and payload.
+16000 PiPL
+BEGIN
+    1, 0L, 10L,
+    "MIB8dnik", 0L, 4L, "FIB8",           // kind: image format
+    "MIB8eman", 0L, 12L, "\013HEIC / HEIF", // Pascal string
+    "MIB84668", 0L, 12L, "PluginMain\0\0",
+    "MIB8srev", 0L, 4L, 0x00010000L,
+    "MIB8edom", 0L, 4L, 0x10L,            // RGB
+    "MIB8CTmf", 0L, 8L, "CIEHMIB8",
+    "MIB8xEdR", 0L, 8L, "HEICHEIF",       // RdEx uses literal extension bytes
+    "MIB8ftmf", 0L, 4L, 0x20L,            // read only
+    "MIB8zsxm", 0L, 4L, 30000, 30000,
+    "MIB8hcxm", 0L, 16L, 0, 0, 0, 3, 0, 0, 0, 0
+END
+
+1 VERSIONINFO
+FILEVERSION 0,1,0,0
+PRODUCTVERSION 0,1,0,0
+FILEOS 0x40004L
+FILETYPE 2
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "FileDescription", "HEIC / HEIF image reader (Windows x64)"
+            VALUE "FileVersion", "0.1.0"
+            VALUE "OriginalFilename", "HEIC.8bi"
+            VALUE "ProductName", "heic-8bi"
+            VALUE "ProductVersion", "0.1.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
